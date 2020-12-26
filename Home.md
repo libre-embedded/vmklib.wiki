@@ -1,3 +1,4 @@
+* we aren't passing signals to the sub-processes (like keyboard-interrupt) and we need to fix that
 * there needs to be a replacement for the tab-completion you get with just `make`, either we support tab-completion or we allow listing options with `-l` or something
 * put readme snippets in config for things that derive from `mk` (actually maybe we should put that in `mk` itself...)
 * does `mk` benefit at all from `datazen`?
