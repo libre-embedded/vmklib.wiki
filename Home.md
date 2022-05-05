@@ -7,3 +7,7 @@
 Also, how do we enforce 100% code coverage?
 
 We also need to make `venv` creation more sophisticated so that we don't install pointless stuff into "non dev" `venv`s.
+
+# Resources
+* https://gmsl.sourceforge.io/
+* https://github.com/drakenclimber/Platform-Agnostic-Makefiles
